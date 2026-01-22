@@ -1,0 +1,10 @@
+Tesseract OCR Setup (Important):
+
+You must install Tesseract OCR separately on your system.
+
+On Windows, download from:
+https://github.com/UB-Mannheim/tesseract/wiki
+
+Then set the path in your script:
+
+pytesseract.pytesseract.tesseract_cmd = r"C:\Program Files\Tesseract-OCR\tesseract.exe"
